@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brittany Brown — Healthcare Data &amp; AI</title>
+<meta name="description" content="Brittany Brown: healthcare administration professional building AI-powered tools on ServiceNow and with Claude.">
+<meta property="og:title" content="Brittany Brown — Healthcare Data & AI">
+<meta property="og:description" content="I turn healthcare workflows into smart, human tools.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23D7FF5C'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%230B0B10'%3EBB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0B10;--card:#17162A;--line:#2A2846;--ink:#F3F1EC;--muted:#C9C6D6;--dim:#8F8BA6;--lime:#D7FF5C;--violet:#A996FF;--coral:#FF9C7F;--sky:#7FD1FF}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--lime)}a:hover{color:#EAFF9E}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;flex-direction:column;gap:96px}
+.mono{font-family:'JetBrains Mono',monospace}
+.disp{font-family:'Space Grotesk',sans-serif;font-weight:700}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding-top:28px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.logo{width:40px;height:40px;border-radius:12px;background:var(--lime);color:var(--bg);display:flex;align-items:center;justify-content:center;font-size:17px}
+nav{display:flex;flex-wrap:wrap;gap:4px;font-size:14px;font-weight:500}
+nav a{color:var(--muted);text-decoration:none;padding:10px 12px;border-radius:10px}
+nav a:hover{color:var(--ink);background:#17162A}
+nav a.gh{color:var(--bg);background:var(--ink);font-weight:600;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:12px}
+h1{margin:0;font-size:clamp(44px,6vw,76px);line-height:.98;letter-spacing:-2.5px}
+h2{margin:0;font-size:clamp(34px,4vw,44px);letter-spacing:-1.5px;line-height:1}
+h3{margin:0;font-size:28px;line-height:1.08;letter-spacing:-1px}
+.hero{display:flex;flex-wrap:wrap;gap:32px;align-items:stretch}
+.hero-l{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:22px;padding-top:24px}
+.lead{margin:0;max-width:620px;font-size:18px;line-height:1.55;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:14px;font-weight:700;text-decoration:none}
+.btn.pri{background:var(--lime);color:var(--bg)}.btn.pri:hover{background:#E5FF8F;color:var(--bg)}
+.btn.sec{border:1px solid #3A3758;color:var(--ink);font-weight:600}.btn.sec:hover{border-color:var(--violet);color:var(--ink)}
+.status{flex:1 1 320px;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:24px;display:flex;flex-direction:column;gap:14px;font-size:13px}
+.status .k{color:var(--dim)}.status .v{font-family:Inter,sans-serif;font-size:15px;color:var(--ink);display:block;margin-top:3px}
+.cursor{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:28px}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:20px}
+.proj{border-radius:28px;padding:24px;display:flex;flex-direction:column;gap:16px}
+.proj.light{background:var(--ink);color:var(--bg)}.proj.dark{background:var(--card);border:1px solid var(--line)}
+.proj p{margin:0;font-size:16px;line-height:1.55}
+.proj.light p{color:#3A3946}.proj.dark p{color:var(--muted)}
+.art{width:100%;aspect-ratio:16/9;border-radius:18px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:18px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-family:'JetBrains Mono',monospace;font-size:12px;padding:6px 10px;border-radius:8px}
+.proj.light .tag{background:#fff}.proj.dark .tag{background:#23213A}
+.links{margin-top:auto;display:flex;flex-wrap:wrap;gap:18px;font-weight:700}
+.links a{text-decoration:none}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.skill ul{list-style:none;margin:0;padding:0}
+.skill li{font-size:15px;color:var(--muted);padding:9px 0;border-top:1px solid var(--line)}
+.log{display:flex;flex-wrap:wrap;gap:32px}
+.log-l{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:14px}
+.log ol{flex:999 1 560px;min-width:0;list-style:none;margin:0;padding:0}
+.log li{display:flex;gap:18px;padding:16px 0;border-top:1px solid var(--line)}
+.log li .d{width:92px;flex:none;font-size:13px;padding-top:3px}
+.log li b{display:block;font-family:'Space Grotesk',sans-serif;font-size:19px;margin-bottom:4px}
+.log li span{font-size:15px;line-height:1.5;color:var(--muted)}
+.tabs{display:flex;gap:6px}
+.tab{min-height:44px;padding:0 16px;border-radius:12px;font:700 14px Inter,sans-serif;border:1px solid #3A3758;background:transparent;color:var(--ink);cursor:pointer}
+.tab[aria-selected=true]{background:var(--lime);border-color:var(--lime);color:var(--bg)}
+.contact{background:var(--lime);color:var(--bg);border-radius:32px;padding:clamp(28px,5vw,56px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px}
+.contact h2{font-size:clamp(36px,5vw,60px);letter-spacing:-2px}
+.contact a.c{border:2px solid var(--bg);color:var(--bg);text-decoration:none;font-weight:700;padding:12px 18px;border-radius:14px}
+.contact a.c.fill{background:var(--bg);color:var(--ink)}
+footer{padding:0 0 40px;color:var(--dim);font-size:13px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cursor{animation:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <a class="brand" href="#top"><span class="logo disp">BB</span><span class="disp" style="font-size:18px">Brittany Brown</span></a>
+  <nav aria-label="Main">
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#log">Building in public</a>
+    <a href="#contact">Contact</a>
+    <a class="gh" href="https://github.com/assistancebybri-bit"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4 1.5-4-2-6-2.5M15 22v-3.5a3 3 0 0 0-.9-2.3c3-.3 6-1.5 6-6.6A5 5 0 0 0 18.8 6 4.7 4.7 0 0 0 18.7 2.5S17.6 2.2 15 4a12.4 12.4 0 0 0-6 0C6.4 2.2 5.3 2.5 5.3 2.5A4.7 4.7 0 0 0 5.2 6 5 5 0 0 0 4 9.6c0 5 3 6.3 6 6.6a3 3 0 0 0-.9 2.3V22"/></svg>GitHub</a>
+  </nav>
+</header>
+
+<main style="display:flex;flex-direction:column;gap:96px">
+<section id="top" class="hero">
+  <div class="hero-l">
+    <span class="mono" style="font-size:13px;letter-spacing:1px;color:var(--lime)">● HEALTHCARE DATA &amp; AI</span>
+    <h1 class="disp">I turn healthcare workflows into <span style="color:var(--violet)">smart, human tools.</span></h1>
+    <p class="lead">Healthcare administration pro with hands-on experience in prior authorization, claims, Epic and HR operations, and 4+ years working remote. Now I design and build AI-powered apps on ServiceNow and with Claude.</p>
+    <div class="btns">
+      <a class="btn pri" href="#projects">See my projects</a>
+      <a class="btn sec" href="https://assistancebybri-bit.github.io/Mind-Space-Demo/">Try the Mind Space demo</a>
+    </div>
+  </div>
+  <aside class="status mono" aria-label="Status">
+    <span style="color:var(--violet);font-weight:700;letter-spacing:1px">~/brittany/status</span>
+    <div><span class="k">studying</span><span class="v">M.S. Healthcare Administration, Compliance &amp; Policies · University of Phoenix · May 2027</span></div>
+    <div><span class="k">alumni</span><span class="v">RiseUp with ServiceNow · Advanced AI Foundations Cohort</span></div>
+    <div><span class="k">degree</span><span class="v">B.S. Healthcare Administration · 2025</span></div>
+    <div><span class="k">based in</span><span class="v">Madison, WI · open to remote</span></div>
+    <span style="margin-top:auto;color:var(--lime)">› building Mind Space 2.0<span class="cursor" style="color:var(--ink)">_</span></span>
+  </aside>
+</section>
+
+<section id="projects">
+  <div class="sec-head"><h2 class="disp">Featured projects</h2><span class="mono" style="font-size:13px;color:var(--dim)">02 PROJECTS · MORE SHIPPING</span></div>
+  <div class="projects">
+    <article class="proj light">
+      <div class="art" style="background:#E4E0F5" aria-hidden="true">
+        <div style="position:absolute;inset:18px 18px auto 18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px">
+          <div style="height:70px;border-radius:12px;background:#fff;padding:10px"><div style="width:40%;height:8px;border-radius:4px;background:#5B3FE0"></div><div style="margin-top:12px;font:700 22px 'Space Grotesk',sans-serif;color:#0B0B10">Submitted</div></div>
+          <div style="height:70px;border-radius:12px;background:#fff;padding:10px"><div style="width:40%;height:8px;border-radius:4px;background:#E0A800"></div><div style="margin-top:12px;font:700 22px 'Space Grotesk',sans-serif;color:#0B0B10">In review</div></div>
+          <div style="height:70px;border-radius:12px;background:#fff;padding:10px"><div style="width:40%;height:8px;border-radius:4px;background:#1FA67A"></div><div style="margin-top:12px;font:700 22px 'Space Grotesk',sans-serif;color:#0B0B10">Approved</div></div>
+        </div>
+        <span class="mono" style="font-size:12px;font-weight:700;color:#4A3FA0">PRIOR AUTH REQUEST FLOW</span>
+      </div>
+      <span class="mono" style="font-size:12px;font-weight:700;color:#5B3FE0">SERVICENOW APP ENGINE · TEAM PROJECT</span>
+      <h3 class="disp">AngelCare — Healthcare Prior Authorization Management</h3>
+      <p>I proposed the initial concept for AngelCare, a ServiceNow application built by our RiseUp team to manage healthcare prior authorization requests. It draws on my years doing prior authorization work.</p>
+      <div class="tags"><span class="tag">ServiceNow App Engine</span><span class="tag">Workflow management</span><span class="tag">Prior authorization</span></div>
+      <div class="links"><a href="https://linkedin.com/in/brittany-b-192811429" style="color:#5B3FE0">See it on LinkedIn →</a></div>
+    </article>
+
+    <article class="proj dark">
+      <div class="art" style="background:#23213A" aria-hidden="true">
+        <div style="position:absolute;inset:18px;border-radius:14px;background:#0E0E12;padding:16px;display:flex;flex-direction:column;gap:8px">
+          <span class="mono" style="font-size:11px;color:#B9B9C6">TUE · 06:42 · NEW MOON</span>
+          <span class="disp" style="font-size:26px;line-height:1">Good morning, <span style="color:#FF7A59">Alex.</span></span>
+          <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:auto">
+            <span style="height:26px;border-radius:6px;background:#5B3FE0"></span><span style="height:26px;border-radius:6px;background:#FF7A59"></span><span style="height:26px;border-radius:6px;background:#E0A800"></span><span style="height:26px;border-radius:6px;background:#1FA67A"></span><span style="height:26px;border-radius:6px;background:#2B8AD9"></span>
+          </div>
+        </div>
+      </div>
+      <span class="mono" style="font-size:12px;font-weight:700;color:var(--lime)">BUILT WITH CLAUDE · IN DAILY USE</span>
+      <h3 class="disp">Mind Space — a personal life OS</h3>
+      <p>An all-in-one dashboard I designed and built with Claude as my AI collaborator. I use it every day. It syncs with Gmail and Google Calendar, plans debt payoff, tracks a job search and calculates Western and Vedic astrology charts.</p>
+      <div class="tags"><span class="tag">AI-assisted build</span><span class="tag">HTML · CSS · JS</span><span class="tag">API integrations</span><span class="tag">QA &amp; debugging</span></div>
+      <div class="links"><a href="https://assistancebybri-bit.github.io/Mind-Space-Demo/">Try the live demo →</a><a href="https://github.com/assistancebybri-bit/Mind-Space-Demo" style="color:var(--muted);font-weight:600">View the code</a></div>
+    </article>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="sec-head"><h2 class="disp">What I bring</h2></div>
+  <div class="skills">
+    <div class="skill"><span class="mono" style="font-size:12px;font-weight:700;color:var(--coral)">01 / HEALTHCARE OPS</span><span class="disp" style="font-size:22px">Healthcare operations</span><ul><li>Prior authorization</li><li>Eligibility verification</li><li>Medical necessity review</li><li>Claims processing</li></ul></div>
+    <div class="skill"><span class="mono" style="font-size:12px;font-weight:700;color:var(--violet)">02 / SYSTEMS</span><span class="disp" style="font-size:22px">Systems &amp; data</span><ul><li>Epic (patient record merges)</li><li>ServiceNow App Engine</li><li>Workflow management</li><li>Data integrity</li></ul></div>
+    <div class="skill"><span class="mono" style="font-size:12px;font-weight:700;color:var(--lime)">03 / AI &amp; BUILD</span><span class="disp" style="font-size:22px">AI &amp; building</span><ul><li>Directing AI to build apps</li><li>Prompt design</li><li>Testing &amp; debugging</li><li>API integrations (Gmail, Calendar)</li></ul></div>
+    <div class="skill"><span class="mono" style="font-size:12px;font-weight:700;color:var(--sky)">04 / PEOPLE</span><span class="disp" style="font-size:22px">People &amp; compliance</span><ul><li>HR operations</li><li>Payroll for 200+ employees</li><li>FMLA, leave &amp; benefits</li><li>Remote support</li></ul></div>
+  </div>
+</section>
+
+<section id="log" class="log">
+  <div class="log-l">
+    <h2 class="disp">Building in public</h2>
+    <p style="margin:0;font-size:16px;line-height:1.55;color:var(--muted)">Every upgrade to Mind Space, logged. The goal is to turn it into a real app others can use.</p>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-t="shipped">Shipped</button>
+      <button class="tab" role="tab" aria-selected="false" data-t="roadmap">Roadmap</button>
+    </div>
+  </div>
+  <ol id="shipped">
+    <li><span class="d mono" style="color:var(--lime)">DEC 2026</span><div><b>Public demo live on GitHub</b><span>A version with sample data that anyone can try, hosted on GitHub Pages.</span></div></li>
+    <li><span class="d mono" style="color:var(--lime)">DEC 2026</span><div><b>Astrology 2.0, Vedic charts, chakra affirmations</b><span>Moon details, retrogrades and houses; a full Vedic chart with dashas; a guided 7-chakra flow; a debt payoff planner.</span></div></li>
+    <li><span class="d mono" style="color:var(--lime)">DEC 2026</span><div><b>Debug pass and speed work</b><span>Fixed lost edits and page jumps, then cut first load time by about 30%.</span></div></li>
+    <li><span class="d mono" style="color:var(--lime)">NOV 2026</span><div><b>Gmail and Calendar sync</b><span>A read-only email sync and a 6:35 AM daily summary with my day, my sky and my priorities.</span></div></li>
+    <li><span class="d mono" style="color:var(--lime)">NOV 2026</span><div><b>Skins, search and music</b><span>Saved color themes, a search across every section and a YouTube Music player.</span></div></li>
+    <li><span class="d mono" style="color:var(--lime)">NOV 2026</span><div><b>Mind Space v1 launched</b><span>To-dos, moods, books, cycle tracking, wins and a job-hunt tracker in one dashboard.</span></div></li>
+  </ol>
+  <ol id="roadmap" hidden>
+    <li><span class="d mono" style="color:var(--violet)">NEXT</span><div><b>Mind Space 2.0 redesign</b><span>A bold, modern look; five rooms; time-of-day modes; a talk-to-it command bar; a growth garden.</span></div></li>
+    <li><span class="d mono" style="color:var(--violet)">LATER</span><div><b>A real app with logins</b><span>Hosting and accounts so friends, family and coworkers can make their own.</span></div></li>
+  </ol>
+</section>
+
+<section id="contact" class="contact">
+  <div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:12px">
+    <h2 class="disp">Let's build something useful.</h2>
+    <p style="margin:0;font-size:17px;line-height:1.5">Open to roles in healthcare data, AI support and ServiceNow.</p>
+  </div>
+  <div class="btns">
+    <a class="c fill" href="mailto:Assistancebybri@gmail.com">Assistancebybri@gmail.com</a>
+    <a class="c" href="https://linkedin.com/in/brittany-b-192811429">LinkedIn</a>
+    <a class="c" href="https://github.com/assistancebybri-bit">GitHub</a>
+  </div>
+</section>
+</main>
+
+<footer><span>© 2026 Brittany Brown</span><span class="mono">built with Claude · hosted on GitHub Pages</span></footer>
+</div>
+<script>
+document.querySelectorAll('.tab').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.tab').forEach(function(x){ x.setAttribute('aria-selected', x===b ? 'true' : 'false'); });
+    document.getElementById('shipped').hidden = b.dataset.t!=='shipped';
+    document.getElementById('roadmap').hidden = b.dataset.t!=='roadmap';
+  });
+});
+</script>
+</body>
+</html>
